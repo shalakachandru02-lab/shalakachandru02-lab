@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi 👋, I'm Sharanya C
 
-<!--
-**shalakachandru02-lab/shalakachandru02-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+☁️ Aspiring Cloud Engineer | AWS | Linux | DevOps
 
-Here are some ideas to get you started:
+🔭 Currently building cloud and automation projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Learning AWS, Docker, Linux, CI/CD and Networking
+
+💻 Projects
+
+- DefectTrack Pro – Product Defect Management System
+- Cartoonify Studio – OpenCV Image Processing Application
+
+🛠️ Skills
+
+- AWS
+- Linux
+- Python
+- Git & GitHub
+- CCNA Networking
+- Django
+
+📫 Reach me: sharanyac2004@gmail.com
